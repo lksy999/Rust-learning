@@ -31,7 +31,6 @@ fn main(){
     println!("You guessed: {guess}");
     println!("The secret number was: {secret_number}");
 
-    
         let guess: u32 = guess.trim().parse().expect("please enter a number!");
 
         //snip
