@@ -71,7 +71,7 @@ Make sure Rust and Cargo are installed.
 Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/lksy999/Rust-learning.git
 ```
 
 Navigate into the project:
@@ -94,7 +94,7 @@ Every commit represents another step in this journey.
 
 ## 🤝 Connect
 
-GitHub: [@k9-Lucky](https://github.com/lksy999)
+GitHub: [@lksy999](https://github.com/lksy999)
 
 ---
 
